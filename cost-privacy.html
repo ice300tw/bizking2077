@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成本王2077 隱私權政策</title>
+<style>
+  :root{--ink:#090c0b;--dim:#54605a;--line:#dce3df;--brand:#00a858;--accent:#008545;--bg:#f6f8f7;--card:#ffffff}
+  @media (prefers-color-scheme:dark){:root{--ink:#e8f0ec;--dim:#96a69e;--line:#242e2a;--brand:#00d16e;--accent:#3ee08e;--bg:#090c0b;--card:#131816}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.75;font-size:16px}
+  main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 24px}
+  .brand{color:var(--brand);font-weight:700;letter-spacing:.16em;font-size:13px}
+  h1{margin:4px 0 4px;font-size:26px}
+  .date{color:var(--dim);font-size:14px;margin-bottom:20px}
+  .tldr{background:color-mix(in srgb,var(--brand) 10%,transparent);border-left:4px solid var(--brand);border-radius:8px;padding:12px 16px;margin:0 0 24px}
+  h2{font-size:18px;margin:28px 0 8px;padding-left:10px;border-left:4px solid var(--brand)}
+  ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  th{color:var(--dim);font-weight:600}
+  a{color:var(--brand)}
+  footer{color:var(--dim);font-size:13px;text-align:center;margin-top:20px}
+</style>
+</head>
+<body>
+<main><div class="card">
+  <div class="brand">個人開發者　黃金濱</div>
+  <h1>成本王2077 隱私權政策</h1>
+  <div class="date">生效日期：2026 年 12 月 8 日</div>
+
+  <div class="tldr"><b>重點摘要：</b>你在成本王2077 輸入的所有產品尺寸、用料參數、供應商報價、模具費與客戶案名，<b>皆以 AES-GCM 加密後只存在你的 iPhone 本機</b>。開發者沒有伺服器，App 不會自動傳送你的資料，也沒有第三方廣告或追蹤工具。若你主動寄出詢價郵件，貴盟會收到信件並用於回覆。</div>
+
+  <h2>1. 我們是誰</h2>
+  <p>成本王2077（以下稱「本 App」）由個人開發者黃金濱（Chin-Pin Huang，以下稱「我們」）開發與提供。本政策說明本 App 如何保護與處理你的資料。</p>
+
+  <h2>2. 你的資料存在哪裡</h2>
+  <ul>
+    <li><b>你的 iPhone 本機加密空間：</b>你在本 App 填寫的計算草稿與儲存的供應商成本記錄，均透過 Apple CryptoKit（AES-GCM）加密後存放在本 App 於你手機上的專屬空間，解密金鑰僅存放於該裝置的 iOS Keychain（限定裝置解鎖時存取），且預設排除於未加密外部備份之外。</li>
+    <li><b>升級遷移自動保護：</b>當本 App 資料結構升級時，只會在你的手機本機空間內建立一份加密備份快照以保護舊紀錄可讀，不會傳送至任何外部伺服器。</li>
+    <li><b>與 ERP王2077 本機連動（選用）：</b>若你在同一支 iPhone 安裝 ERP王2077，並主動於成本記錄詳情頁按下「送到 ERP王的打樣／品質」，本 App 只會透過裝置本機的 URL Scheme 將該筆規格帶入 ERP王2077，不經過任何網路伺服器。</li>
+  </ul>
+
+  <h2>3. 會用到的手機驗證與系統功能</h2>
+  <table>
+    <tr><th>功能</th><th>用途</th><th>資料去向</th></tr>
+    <tr><td>Face ID／裝置密碼</td><td>進入 App 時解鎖本機成本資料，並在切換至背景時自動遮罩畫面</td><td>由 iOS 系統在裝置端驗證，我們不會也無法取得你的生物辨識或密碼資料</td></tr>
+    <tr><td>系統郵件（向貴盟詢價）</td><td>當你主動點擊「向貴盟詢價」時，開啟系統郵件草稿並預填已填寫的公司與專案名稱、產品尺寸、重量、數量與相關規格</td><td>你可先檢查並編輯草稿。若你選擇寄出，貴盟會收到寄件資訊及信件內容，用於回覆詢價與必要的商務聯繫。</td></tr>
+    <tr><td>檔案匯出／匯入</td><td>於「資料安全與免費備份」匯出或還原密碼保護的加密備份檔</td><td>備份檔由你自行輸入至少 8 碼密碼加密後儲存至你指定的位置，App 不會保存你的備份密碼</td></tr>
+  </table>
+
+  <h2>4. 我們不做的事</h2>
+  <ul>
+    <li>不建立帳號、不要求註冊登入，沒有自己的雲端伺服器。</li>
+    <li>不會自動上傳計算草稿、供應商名單或採購底價，也不販售個人資料。</li>
+    <li>沒有第三方廣告，不使用任何分析 SDK 或跨 App 追蹤技術。</li>
+  </ul>
+
+  <h2>5. 資料保留與刪除</h2>
+  <ul>
+    <li>你可以隨時在 App 右上角「成本記錄」中左滑刪除單筆記錄，或點選垃圾桶圖示一次清除全部成本記錄。</li>
+    <li>從 iPhone 移除本 App 將一併刪除本機儲存空間內的成本資料。建議移除或換機前，先至「資料安全與免費備份」匯出加密備份檔。</li>
+  </ul>
+
+  <h2>6. 兒童隱私</h2>
+  <p>本 App 為商業採購與工程成本試算用途設計，不以 13 歲以下兒童為對象。</p>
+
+  <h2>7. 政策更新</h2>
+  <p>若未來本政策有變更（例如新增選用的雲端同步功能），我們會先更新本頁與生效日期，並於 App 更新說明中清楚告知。</p>
+
+  <h2>8. 聯絡我們</h2>
+  <p>黃金濱（Chin-Pin Huang）<br>Email：<a href="mailto:chris@kmondpkg.com">chris@kmondpkg.com</a><br>官方網站：<a href="https://www.kmondpkg.com/">https://www.kmondpkg.com/</a></p>
+</div>
+<footer>© 2026 黃金濱</footer>
+</main>
+</body>
+</html>
